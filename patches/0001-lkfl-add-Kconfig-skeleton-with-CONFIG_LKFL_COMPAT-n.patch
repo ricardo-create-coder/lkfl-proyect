@@ -1,0 +1,29 @@
+From 97a85e7d2b29216b4e46f665d2b9ddccd25a7603 Mon Sep 17 00:00:00 2001
+From: ricardo-create-coder <ricardo.r.pensamiento@gmail.com>
+Date: Mon, 21 Dec 2026 21:46:24 -0300
+Subject: [PATCH] lkfl: add Kconfig skeleton with CONFIG_LKFL_COMPAT=n
+
+Signed-off-by: ricardo-create-coder <ricardo.r.pensamiento@gmail.com>
+---
+ lkfl/Kconfig | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+ create mode 100644 lkfl/Kconfig
+
+diff --git a/lkfl/Kconfig b/lkfl/Kconfig
+new file mode 100644
+index 000000000..3fc3292c5
+--- /dev/null
++++ b/lkfl/Kconfig
+@@ -0,0 +1,9 @@
++# SPDX-License-Identifier: GPL-2.0
++
++menuconfig LKFL_COMPAT
++	bool "LKFL cross-system compatibility primitives"
++	default n
++	help
++	  Experimental, neutral compatibility primitives for LKFL.
++	  Leaves standard Linux ABI untouched when disabled.
++	  Say N unless actively testing LKFL patchsets.
+-- 
+2.56.1.windows.2
+
